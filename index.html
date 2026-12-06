@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tanvir Ahmed | Portfolio</title>
+  <meta name="description" content="Personal portfolio of Tanvir Ahmed.">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+    a { color: #38bdf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header, section, footer {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+    }
+    header { padding-top: 4rem; }
+    h1 { font-size: 2.75rem; margin: 0 0 .25rem; color: #fff; }
+    .tagline { font-size: 1.25rem; color: #94a3b8; margin: 0 0 1.5rem; }
+    h2 {
+      font-size: 1.5rem;
+      color: #fff;
+      border-bottom: 1px solid #334155;
+      padding-bottom: .5rem;
+    }
+    .btn {
+      display: inline-block;
+      background: #38bdf8;
+      color: #0f172a;
+      padding: .6rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      margin-right: .5rem;
+    }
+    .btn:hover { text-decoration: none; background: #7dd3fc; }
+    .skills { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+    .skills li {
+      background: #1e293b;
+      border: 1px solid #334155;
+      padding: .35rem .8rem;
+      border-radius: 999px;
+      font-size: .95rem;
+    }
+    .projects { display: grid; gap: 1rem; }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .card h3 { margin: 0 0 .25rem; color: #fff; }
+    .card p { margin: 0; color: #cbd5e1; }
+    footer { text-align: center; color: #64748b; font-size: .9rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hi, I'm Tanvir Ahmed 👋</h1>
+    <p class="tagline">[Your role, e.g. Student / Web Developer / Video Creator]</p>
+    <a class="btn" href="#projects">See my work</a>
+    <a class="btn" href="https://github.com/Tanv9r">GitHub</a>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p>
+      [Write 2-3 sentences about yourself. Where you are from, what you study or
+      do, and what you enjoy building or learning.]
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>GitHub</li>
+      <li>[Another skill]</li>
+      <li>[Another skill]</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>This Website</h3>
+        <p>
+          A personal portfolio built with plain HTML and CSS, hosted free on
+          GitHub Pages.
+        </p>
+      </div>
+      <div class="card">
+        <h3>[Project name]</h3>
+        <p>[One sentence about what it is and what you learned.]</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      Find me on <a href="https://github.com/Tanv9r">GitHub</a>.
+    </p>
+  </section>
+
+  <footer>
+    &copy; 2026 Tanvir Ahmed
+  </footer>
+
+</body>
+</html>
